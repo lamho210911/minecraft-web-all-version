@@ -1,0 +1,16 @@
+{
+  "name": "eaglercraft-selfhost",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tự host Eaglercraft (Minecraft trong trình duyệt) trên máy local",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs --open",
+    "serve": "node server.mjs",
+    "public": "node server.mjs --public"
+  },
+  "dependencies": {
+    "chalk": "^6.0.1",
+    "ws": "^8.23.4"
+  }
+}
